@@ -1,0 +1,28 @@
+● ssh.service - OpenBSD Secure Shell server
+     Loaded: loaded (/lib/systemd/system/ssh.service; enabled; vendor preset: enabled)
+     Active: active (running) since Mon 2026-12-28 12:30:20 MSK; 7h ago
+       Docs: man:sshd(8)
+             man:sshd_config(5)
+    Process: 826 ExecStartPre=/usr/sbin/sshd -t (code=exited, status=0/SUCCESS)
+   Main PID: 839 (sshd)
+      Tasks: 1 (limit: 6834)
+     Memory: 6.1M
+        CPU: 268ms
+     CGroup: /system.slice/ssh.service
+             └─839 "sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups"
+
+дек 28 12:30:19 acer systemd[1]: Starting OpenBSD Secure Shell server...
+дек 28 12:30:20 acer sshd[839]: Server listening on 0.0.0.0 port 22.
+дек 28 12:30:20 acer sshd[839]: Server listening on :: port 22.
+дек 28 12:30:20 acer systemd[1]: Started OpenBSD Secure Shell server.
+дек 28 13:07:29 acer sshd[2984]: Accepted publickey for evgeniy from 192.168.0.153 port 39666 ssh2: ED25519 SHA256:bNERD6F5mnC2ve/x8zrzeXwVqcfKH78oztnXcCvA8q8
+дек 28 13:07:29 acer sshd[2984]: pam_unix(sshd:session): session opened for user evgeniy(uid=1000) by (uid=0)
+дек 28 20:03:48 acer sshd[15175]: Accepted publickey for evgeniy from 192.168.0.153 port 37884 ssh2: ED25519 SHA256:bNERD6F5mnC2ve/x8zrzeXwVqcfKH78oztnXcCvA8q8
+дек 28 20:03:48 acer sshd[15175]: pam_unix(sshd:session): session opened for user evgeniy(uid=1000) by (uid=0)
+active
+enabled
+дек 28 12:30:20 acer systemd[1]: Started OpenBSD Secure Shell server.
+дек 28 13:07:29 acer sshd[2984]: Accepted publickey for evgeniy from 192.168.0.153 port 39666 ssh2: ED25519 SHA256:bNERD6F5mnC2ve/x8zrzeXwVqcfKH78oztnXcCvA8q8
+дек 28 13:07:29 acer sshd[2984]: pam_unix(sshd:session): session opened for user evgeniy(uid=1000) by (uid=0)
+дек 28 20:03:48 acer sshd[15175]: Accepted publickey for evgeniy from 192.168.0.153 port 37884 ssh2: ED25519 SHA256:bNERD6F5mnC2ve/x8zrzeXwVqcfKH78oztnXcCvA8q8
+дек 28 20:03:48 acer sshd[15175]: pam_unix(sshd:session): session opened for user evgeniy(uid=1000) by (uid=0)

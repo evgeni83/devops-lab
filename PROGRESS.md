@@ -22,6 +22,7 @@
 | 27.12.2026 | Этап 1. Занятие 1 — файловая система и CLI | Практика: `pwd`, `>`/`>>`, `2>`, пайпы, `find`+`wc -l`, `du`/`df`, `type` (builtin/alias/файл), `/proc/PID` (`cwd`, `cmdline`, `\0`, `tr`), коммит `3fbe8b9` | Активная практика зашла лучше; подсказки по hint-ladder ур. 1–2 (`cd`, `wc`, `/proc`). `git add .` из подпапки не захватил PLAN/PROGRESS — обсудили |
 | 27.12.2026 | Этап 1. Занятие 2 — права, пользователи, группы | `whoami`/`groups`, разбор `ls -l`, `chmod 600`/`g+r`, эксперимент с каталогом `000`/`444`/`755`, `umask 0002` и подоболочка `umask 077`, `chown` без/с `sudo`, запись в файл root | Числа прав сначала путал (r=4,w=2,x=1 — разобрали); umask понял; chown/sudo усвоил |
 | 27.12.2026 | Этап 1. Сводная практика №1 (занятия 1–2) | Разминка по памяти (3/3 верно: du/df, 554, umask 022); мини-лаб: structure + chmod, `./run.sh` vs `bash run.sh`, «сломай-почини» (испорченные права в `practice01/broken`) | Починил сам: 711→755, data 555→755, report 400; проверено мной: скрипты печатают deployed/cleaned, файлы читаются |
+| 28–29.12.2026 | Этап 1. Занятие 3 — процессы, сигналы, systemd | `sleep &`, `ps -p`, `kill`/`kill -9`, `kill -STOP`/`-CONT`, `ps -o pid,ppid,cmd`, цепочка `systemd(1)→systemd --user→gnome-terminal-server→bash`, `systemctl status/is-active/is-enabled ssh`, `journalctl -u ssh`, `ss -tlnp` (без/с sudo), stop/start службы `cups` | Уверенно: SIGNAL/STAT после объяснения; PID sshd совпал; увидел смену PID после рестарта. Вывод писал в файл `stage1/lesson03` |
 
 ## Открытые вопросы к ученику
 
